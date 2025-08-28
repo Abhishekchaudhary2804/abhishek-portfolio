@@ -14,7 +14,7 @@ Any changes you make to your deployed app will be automatically pushed to this r
 
 Your project is live at:
 
-**[https://vercel.com/abhishek-chaudharys-projects-ef4a3ebf/v0-portfolio-website](https://vercel.com/abhishek-chaudharys-projects-ef4a3ebf/v0-portfolio-website)**
+**[[https://vercel.com/abhishek-chaudharys-projects-ef4a3ebf/v0-portfolio-website](https://vercel.com/abhishek-chaudharys-projects-ef4a3ebf/v0-portfolio-website](https://abhishek-portfolio-five-theta.vercel.app/))**
 
 ## Build your app
 
